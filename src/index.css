@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --electric-orange: 255 107 53;
+    --deep-magenta: 196 30 58;
+    --bright-cyan: 0 255 255;
+    --neon-green: 57 255 20;
+    --electric-purple: 138 43 226;
+    --bright-yellow: 255 255 0;
+    --bright-pink: 255 20 147;
+    --coral: 255 127 80;
+    --primary-bg-color: 230 244 255; /* Changed to #E6F4FF */
+    --vibrant-orange: 255 159 64;
+  }
+}
+
+body {
+  @apply bg-primary-bg-color text-gray-900; /* Changed text color for contrast */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.text-electric-orange {
+  color: rgb(var(--electric-orange));
+}
+
+.text-deep-magenta {
+  color: rgb(var(--deep-magenta));
+}
+
+.text-bright-cyan {
+  color: rgb(var(--bright-cyan));
+}
+
+.text-neon-green {
+  color: rgb(var(--neon-green));
+}
+
+.text-electric-purple {
+  color: rgb(var(--electric-purple));
+}
+
+.text-bright-yellow {
+  color: rgb(var(--bright-yellow));
+}
+
+.text-bright-pink {
+  color: rgb(var(--bright-pink));
+}
+
+.text-coral {
+  color: rgb(var(--coral));
+}
+
+.bg-electric-orange {
+  background-color: rgb(var(--electric-orange));
+}
+
+.bg-deep-magenta {
+  background-color: rgb(var(--deep-magenta));
+}
+
+.bg-bright-cyan {
+  background-color: rgb(var(--bright-cyan));
+}
+
+.bg-neon-green {
+  background-color: rgb(var(--neon-green));
+}
+
+.bg-electric-purple {
+  background-color: rgb(var(--electric-purple));
+}
+
+.bg-bright-yellow {
+  background-color: rgb(var(--bright-yellow));
+}
+
+.bg-bright-pink {
+  background-color: rgb(var(--bright-pink));
+}
+
+.bg-coral {
+  background-color: rgb(var(--coral));
+}
+
+.bg-primary-bg-color {
+  background-color: rgb(var(--primary-bg-color));
+}
+
+.bg-vibrant-orange {
+  background-color: rgb(var(--vibrant-orange));
+}
